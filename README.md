@@ -32,7 +32,7 @@
 
 ## 下载与更新记录
 
-**随行 V2.2.23（1088）**　修复已知问题，优化体验。 [GitHub 下载](https://github.com/chb225/suixing-releases/releases/tag/v2.2.23) · [Gitee 下载](https://gitee.com/shu_hua/suixing/releases/tag/v2.2.23)
+**随行 V2.2.24（1089）**　修复已知问题，优化体验。 [GitHub 下载](https://github.com/chb225/suixing-releases/releases/tag/v2.2.24) · [Gitee 下载](https://gitee.com/shu_hua/suixing/releases/tag/v2.2.24)
 
 - [GitHub 发行版](https://github.com/chb225/suixing-releases/releases)
 - [Gitee 发行版](https://gitee.com/shu_hua/suixing/releases)
