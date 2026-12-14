@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "versionCode": 1167,
-  "versionName": "2.7.5",
-  "apkUrl": "https://github.com/chb225/suixing-releases/releases/download/v2.7.5/suixing-2.7.5-1167.apk",
+  "versionCode": 1168,
+  "versionName": "2.7.6",
+  "apkUrl": "https://github.com/chb225/suixing-releases/releases/download/v2.7.6/suixing-2.7.6-1168.apk",
   "sizeBytes": 10467519,
-  "sha256": "f04b5ba6abaa73187278278c55e68672c7e59c91f7666441b2c3171e29ab572c",
-  "notes": "修复已知问题，优化体验。"
+  "sha256": "0cf56a451dec03a74edbdf5e6885d476112b5f81262a1294fa37a3318e39d2d2",
+  "notes": "改进用车记录筛选、日期选择和启动重试。Android 14 至 17 模拟器的安装、覆盖升级和离线回归已通过。正常授权后，正式签名应用内日历的边缘返回手势和三键返回尚未验证。"
 }
