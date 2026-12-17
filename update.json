@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "versionCode": 1177,
-  "versionName": "2.10.5",
-  "apkUrl": "https://github.com/chb225/suixing-releases/releases/download/v2.10.5/suixing-2.10.5-1177.apk",
-  "sizeBytes": 10582690,
-  "sha256": "cc15ec7893deb58b2dcfcc6b616098a1895d425faaf5d81512c4ee9b61510834",
+  "versionCode": 1180,
+  "versionName": "2.10.8",
+  "apkUrl": "https://github.com/chb225/suixing-releases/releases/download/v2.10.8/suixing-2.10.8-1180.apk",
+  "sizeBytes": 10607266,
+  "sha256": "910664cbb588f46a5c31d77e7f111a37673c381d768e56a4939b3f887d1c6c0e",
   "notes": "修复已知问题，优化体验。"
 }
