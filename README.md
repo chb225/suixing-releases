@@ -36,7 +36,7 @@
 
 ## 下载与更新记录
 
-**随行 V2.13.0（1197）**　修复已知问题，优化体验。 [GitHub 下载](https://github.com/chb225/suixing-releases/releases/tag/v2.13.0) · [Gitee 下载](https://gitee.com/shu_hua/suixing/releases/tag/v2.13.0)
+**随行 V2.13.1（1198）**　修复已知问题，优化体验。 [GitHub 下载](https://github.com/chb225/suixing-releases/releases/tag/v2.13.1) · [Gitee 下载](https://gitee.com/shu_hua/suixing/releases/tag/v2.13.1)
 
 - [GitHub 发行版](https://github.com/chb225/suixing-releases/releases)
 - [Gitee 发行版](https://gitee.com/shu_hua/suixing/releases)
